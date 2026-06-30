@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Downloaded model files (large — users download these themselves)
+piper_voices/
+*.onnx
+*.onnx.json
+
+# Generated output
+transcripts.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
