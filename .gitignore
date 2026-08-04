@@ -17,8 +17,13 @@ piper_voices/
 # Generated output
 transcripts.txt
 
-# OS / editor
+# Large installers (download these yourself — GitHub caps files at 100 MB)
+OllamaSetup.exe
+*.exe
+
+# OS / editor / tooling
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+.claude/
